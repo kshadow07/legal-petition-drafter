@@ -12,6 +12,7 @@ Read this file once per task, then only the needed skill. Reuse files already re
 | English petition or substantive revision | `skills/petition-drafter/SKILL.md` |
 | Surrender-cum-bail petition | `assets/templates/criminal/surrender-cum-bail-petition.md` and `skills/petition-drafter/SKILL.md` |
 | Tenancy agreement, rent agreement, monthly tenancy, or kirayanama | `assets/templates/property/monthly-tenancy-english-v1.md`; use intake skill first for source pages |
+| Legal notice in English (any subject) sent by Harendra Kumar Sinha | `assets/templates/notice/legal-notice-letterhead-english-v1.md` (+ its .html skeleton and `assets/styles/letterhead-notice.css`); letterhead on every page replaces the 85 mm gap |
 | Simple affidavit (any affidavit of numbered statements) | `assets/templates/affidavit/simple-affidavit-v1.md`; use intake skill first for source pages |
 | Family partition deed or related property instrument | `skills/family-partition-deed/SKILL.md`; use intake skill first for source pages |
 | Attached case-document pages, including handwriting/images/scans | Read `skills/intake-and-ocr/SKILL.md` before drafting; then the selected language/document skill |
@@ -43,6 +44,7 @@ Read this file once per task, then only the needed skill. Reuse files already re
 - Do not file, sign, send or publish client documents without explicit authorization.
 
 ## Available templates
+- English legal notice on Harendra Kumar Sinha letterhead: `assets/templates/notice/legal-notice-letterhead-english-v1.md`, user-approved 2026-11-29 (Chawla Enterprises sample). Format only; printed letterhead + `Page | n` footer on every page, Carlito 12 pt double-spaced. Exception to the 85 mm top-gap default.
 - Monthly tenancy agreement: `assets/templates/property/monthly-tenancy-english-v1.md`, user-approved 2026-09-30. Default format for tenancy/rent agreement requests; current-source facts and language control.
 - Simple affidavit: `assets/templates/affidavit/simple-affidavit-v1.md`, user-approved 2026-10-16. Format only; current-source facts control.
 - Cause-list layout and reusable visual prompt: `skills/daily-cause-list/SKILL.md`. User-provided CSV/case rows are the source of truth.

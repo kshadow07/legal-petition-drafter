@@ -1,0 +1,37 @@
+/* Harendra Kumar Sinha – English legal notice letterhead format
+   (modelled on the Chawla Enterprises second legal notice sample) */
+@page {
+  size: A4 portrait;
+  margin: 71mm 24mm 22mm 28mm;
+  @top-center { content: element(lh); width: 100%; vertical-align: bottom; }
+  @bottom-right { content: "Page | " counter(page); font-family: Carlito, Calibri, sans-serif; font-size: 10pt; padding-bottom: 6mm; }
+}
+body { font-family: Carlito, Calibri, sans-serif; font-size: 12pt; line-height: 2; color: #000; margin: 0; }
+
+/* running letterhead */
+.lh { position: running(lh); width: 100%; line-height: 1.2; padding-bottom: 2mm; }
+.lh .row { display: table; width: 100%; }
+.lh .left { display: table-cell; width: 62%; vertical-align: top; }
+.lh .right { display: table-cell; width: 38%; vertical-align: top; padding-top: 9mm; font-size: 8pt; line-height: 1.25; }
+.lh .name { font-size: 20pt; font-weight: bold; line-height: 1.15; }
+.lh .quals { font-size: 10.5pt; font-weight: bold; line-height: 1.55; }
+.lh .rh { font-size: 9pt; font-weight: bold; text-decoration: underline; display: block; margin: 1px 0; }
+.lh .rule { border-top: 2pt solid #000; border-bottom: 0.6pt solid #000; height: 1.6pt; margin: 3mm -2mm 0 -2mm; }
+.lh .date { text-align: right; font-size: 12pt; margin-top: 1.5mm; padding-right: 4mm; }
+
+/* body */
+p { margin: 0 0 4px; text-align: justify; }
+.to { margin-top: 2mm; }
+.addr { margin: 4mm 0 4mm 6mm; line-height: 1.25; }
+.subject { line-height: 1.3; margin: 4mm 0 3mm; padding-left: 21mm; text-indent: -21mm; }
+.subject .lbl { font-weight: bold; text-decoration: underline; }
+.subject .txt { font-weight: bold; text-decoration: underline; }
+.content { text-indent: 13mm; }
+.para { padding-left: 10mm; position: relative; margin-bottom: 4px; }
+.para .n { position: absolute; left: 0; }
+.sub { padding-left: 18mm; position: relative; margin: 0; }
+.sub .n { position: absolute; left: 10mm; }
+.thanks { text-align: center; margin-top: 4mm; }
+.closing { break-inside: avoid; }
+.yf { margin-left: 62%; margin-top: 2mm; }
+.sig { margin-left: 52%; width: 48%; text-align: center; margin-top: 12mm; line-height: 1.4; }
