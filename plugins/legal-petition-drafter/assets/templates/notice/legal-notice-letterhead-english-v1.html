@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Legal Notice</title>
+<link rel="stylesheet" href="../../styles/letterhead-notice.css"></head>
+<body>
+
+<div class="lh">
+  <div class="row">
+    <div class="left">
+      <div class="name">HARENDRA KUMAR SINHA</div>
+      <div class="quals">M.A., L.L.B., ADVOCATE.<br>JAMSHEDPUR COURT.</div>
+    </div>
+    <div class="right">
+      <span class="rh">Court office :</span>
+      Table No.60, First floor,<br>Bar Association Building,<br>Hume Pipe Road, Bhuiyadih,<br>Back Side, M.G.M. Hospital,<br>Jamshedpur.
+      <span class="rh">Residence cum office :</span>
+      Harharguttu (Near Post office)<br>Phone No.0657-2298181,<br>Mobile : 9334614776.<br>Email : harendrakr.sinha75@gmail.com
+    </div>
+  </div>
+  <div class="rule"></div>
+  <div class="date">Date : ............................</div>
+</div>
+
+<p class="to">To,</p>
+<div class="addr">
+<b>{{NOTICEE_NAME}}</b>,<br>
+{{RELATION}} {{PARENT_OR_SPOUSE}},<br>
+{{ADDRESS_LINE_1}},<br>
+{{ADDRESS_LINE_2}},<br>
+District {{DISTRICT}}, {{STATE}}.
+</div>
+<!-- Several noticees: number them 1) 2) as separate .addr blocks; bold the name and any Mobile No. -->
+
+<p class="subject"><span class="lbl">Subject :-</span> <span class="txt">{{SUBJECT}}</span></p>
+
+<p>Sir,</p>
+<p class="content">Under instruction from my client, {{CLIENT_NAME_AND_DESCRIPTION}}, resident of {{CLIENT_ADDRESS}}, I am giving you this Legal Notice as under:-</p>
+
+<p class="para"><span class="n">1.</span>That {{FACT_1}}</p>
+<p class="para"><span class="n">2.</span>That {{FACT_2}}</p>
+<!-- Sub-points: <p class="sub"><span class="n">(a)</span>...</p> -->
+
+<p class="para"><span class="n">{{N}}.</span>That by way of this Legal Notice, I, on behalf of my client, hereby call upon you noticee to {{DEMAND}} within <b>15 days of receipt of this notice</b>, failing which my client shall be at liberty to take such <b>legal proceedings</b> as may be available to her/him under law, without any further notice, and all cost and consequences thereof shall be on you noticee.</p>
+
+<p class="para"><span class="n">{{N+1}}.</span>That a copy of this notice has been retained in my office for record and future necessary action.</p>
+
+<div class="closing">
+  <p class="thanks">Thanking you.</p>
+  <p class="yf">Yours faithfully,</p>
+  <div class="sig">(HARENDRA KUMAR SINHA)<br>Advocate.</div>
+</div>
+
+</body>
+</html>
