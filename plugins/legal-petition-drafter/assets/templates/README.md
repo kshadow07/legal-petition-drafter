@@ -6,4 +6,6 @@
 
 - `affidavit/simple-affidavit-v1.md`: simple affidavit template (numbered statements, identified-by, verification, notary lines), approved by the user on 2026-10-16. Times layout, about 78 mm top gap, single page; anonymised, no client facts.
 
+- `partnership/partnership-deed-english-v1.md`: two-partner deed of partnership, approved by the user on 2026-12-01. Times 12.5 pt, 2 in top gap on every page, numbered clauses without bold headings, no footer; anonymised, no client facts.
+
 For other matter types, use supplied approved formats or a first draft. Do not invent a template inventory. Record template versions and anonymize client details.
